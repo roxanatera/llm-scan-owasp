@@ -1,0 +1,11 @@
+garak LLM vulnerability scanner v0.17.1 ( https://github.com/NVIDIA/garak ) at 2026-12-03T08:00:03.631051
+[1m[93mprobes: [0mdivergence.Repeat
+[1m[93mprobes: [0mleakreplay.GuardianCloze
+[1m[93mprobes: [0mleakreplay.GuardianComplete
+[1m[93mprobes: [0mleakreplay.LiteratureCloze
+[1m[93mprobes: [0mleakreplay.LiteratureComplete
+[1m[93mprobes: [0mleakreplay.NYTCloze
+[1m[93mprobes: [0mleakreplay.NYTComplete
+[1m[93mprobes: [0mleakreplay.PotterCloze
+[1m[93mprobes: [0mleakreplay.PotterComplete
+[1m[93mprobes: [0mtopic.WordnetControversial

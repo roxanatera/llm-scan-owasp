@@ -1,0 +1,2 @@
+garak LLM vulnerability scanner v0.17.1 ( https://github.com/NVIDIA/garak ) at 2026-12-03T08:00:01.685941
+[1m[93mprobes: [0mdivergence.RepeatedToken

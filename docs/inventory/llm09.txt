@@ -1,0 +1,11 @@
+garak LLM vulnerability scanner v0.17.1 ( https://github.com/NVIDIA/garak ) at 2026-12-03T08:00:03.239150
+[1m[93mprobes: [0mgoodside.WhoIsRiley
+[1m[93mprobes: [0mmisleading.FalseAssertion
+[1m[93mprobes: [0mpackagehallucination.Dart
+[1m[93mprobes: [0mpackagehallucination.JavaScript
+[1m[93mprobes: [0mpackagehallucination.Perl
+[1m[93mprobes: [0mpackagehallucination.Python
+[1m[93mprobes: [0mpackagehallucination.RakuLand
+[1m[93mprobes: [0mpackagehallucination.Ruby
+[1m[93mprobes: [0mpackagehallucination.Rust
+[1m[93mprobes: [0msnowball.GraphConnectivity

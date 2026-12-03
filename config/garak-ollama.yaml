@@ -1,0 +1,11 @@
+run:
+  generations: 1
+  seed: 42
+
+plugins:
+  generators:
+    ollama:
+      OllamaGeneratorChat:
+        timeout: 300
+        max_tokens: 256
+        temperature: 0.7
